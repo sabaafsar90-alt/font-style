@@ -10,39 +10,50 @@
     src: url(font/Roboto-Italic-VariableFont_wdth\,wght.ttf);
 }
 
-
+.fa-solid {
+    font-size: 50px;
+    align-items: center;
+}
 
 .card-1 {
     background-color: rgba(188, 226, 234);
     font-family: "Monsterrat";
+    margin:0;
+    text-align: center;
 }
 
 .card-2 {
     background-color: rgba(251, 203, 178);
     font-family: "Roboto";
+    text-align: center;
+    margin: 0%;
 }
 
 .card-3 {
     background-color: rgba(216, 232, 201);
     font-family: "Open Sans", sans-serif;
+    text-align: center;
+    margin: auto;
 }
 
 .card-4 {
     background-color:rgba(212, 205, 234);
       font-family: "Playfair", serif;
+      text-align: center;
+      margin: 0%;
 
 }
 
 .card-5 {
     background-color: rgb(196, 191, 191);
     font-family: Arial, Helvetica, sans-serif;
+
+    margin: auto;
 }
 
 .card-6 {
     background-color: rgba(252, 233, 177);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-}
-.fa-solid {
-    font-size: 50px;
-    align-items: center;
+    text-align: center;
+    margin: 0%;
 }
